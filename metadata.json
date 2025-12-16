@@ -1,0 +1,5 @@
+{
+  "name": "Kuga ASR Suite",
+  "description": "A production-ready React implementation of the Kuga ASR Toolkit interface, featuring a cyberpunk aesthetic, interactive configuration, and simulated AI-driven verbose logging using Gemini.",
+  "requestFramePermissions": []
+}
